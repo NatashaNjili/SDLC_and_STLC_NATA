@@ -19,7 +19,7 @@
 This report was built to meet the Practical Project 1 brief (test a sample web application and deliver a test plan, at least 15 test cases, execution records and an initial defect log).
 
 | Brief requirement | Where it is covered |
-|---|---|---|
+|---|---|
 | Test a sample web application | NATA web app (Section 5) |
 | Test plan | Section 4 |
 | Test scenarios | Section 7 |
