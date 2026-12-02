@@ -372,7 +372,7 @@ Screenshots E1 to E13 were captured during test execution on 2 December 2026. Ea
 
 **E1 – Home page** (TC-001, TC-002)
 
-![E1 Home page](docs/screenshots/E1.png)
+![E1 Home page](images/E1.png)
 
 **E2 – Smart Email Generator** (TC-003, TC-010)
 
@@ -404,7 +404,7 @@ Screenshots E1 to E13 were captured during test execution on 2 December 2026. Ea
 
 **E9 – 404 page** (TC-011, TC-012, TC-048)
 
-![E9 404 page](docs/screenshots/E9.png)
+![E9 404 page](images/E9.png)
 
 **E10 – Validation: blank purpose** (TC-013)
 
