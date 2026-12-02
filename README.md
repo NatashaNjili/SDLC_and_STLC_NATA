@@ -376,31 +376,31 @@ Screenshots E1 to E13 were captured during test execution on 2 December 2026. Ea
 
 **E2 – Smart Email Generator** (TC-003, TC-010)
 
-![E2 Email page](docs/screenshots/E2.png)
+![E2 Email page](images/E2.png)
 
 **E3 – Meeting Notes Summarizer** (TC-004)
 
-![E3 Notes page](docs/screenshots/E3.png)
+![E3 Notes page](images/E3.png)
 
 **E4 – AI Task Planner** (TC-005)
 
-![E4 Planner page](docs/screenshots/E4.png)
+![E4 Planner page](images/E4.png)
 
 **E5 – Research Assistant** (TC-006)
 
-![E5 Research page](docs/screenshots/E5.png)
+![E5 Research page](images/E5.png)
 
 **E6 – Image Studio** (TC-007, TC-034)
 
-![E6 Image Studio page](docs/screenshots/E6.png)
+![E6 Image Studio page](images/E6.png)
 
 **E7 – Code Generator** (TC-008)
 
-![E7 Code Generator page](docs/screenshots/E7.png)
+![E7 Code Generator page](images/E7.png)
 
 **E8 – Chat Assistant** (TC-009, TC-030)
 
-![E8 Chat page](docs/screenshots/E8.png)
+![E8 Chat page](images/E8.png)
 
 **E9 – 404 page** (TC-011, TC-012, TC-048)
 
@@ -408,16 +408,16 @@ Screenshots E1 to E13 were captured during test execution on 2 December 2026. Ea
 
 **E10 – Validation: blank purpose** (TC-013)
 
-![E10 Validation](docs/screenshots/E10.png)
+![E10 Validation](images/E10.png)
 
 **E11 – Backend failure** (TC-017, TC-047, DEF-001)
 
-![E11 Backend failure](docs/screenshots/E11.png)
+![E11 Backend failure](images/E11.png)
 
 **E12 – Mobile home, 390 x 844** (TC-040)
 
-<img src="docs/screenshots/E12.png" alt="E12 Mobile home" width="217">
+<img src="images/E12.png" alt="E12 Mobile home" width="217">
 
 **E13 – Mobile Email page, 390 x 844** (TC-041)
 
-<img src="docs/screenshots/E13.png" alt="E13 Mobile email page" width="258">
+<img src="images/E13.png" alt="E13 Mobile email page" width="258">
