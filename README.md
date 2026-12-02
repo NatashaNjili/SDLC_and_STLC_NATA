@@ -18,17 +18,17 @@
 
 This report was built to meet the Practical Project 1 brief (test a sample web application and deliver a test plan, at least 15 test cases, execution records and an initial defect log).
 
-| Brief requirement | Where it is covered | Met? |
+| Brief requirement | Where it is covered |
 |---|---|---|
-| Test a sample web application | NATA web app (Section 5) | ✅ |
-| Test plan | Section 4 | ✅ |
-| Test scenarios | Section 7 | ✅ |
-| Minimum 15 test cases | Section 8 – 48 test cases | ✅ |
-| Positive and negative testing | Section 8 (Type column) | ✅ |
-| Functional and non-functional testing | Section 8 (Category column) | ✅ |
-| Test execution records | Section 9 | ✅ |
-| Initial defect log | Section 11 | ✅ |
-| SDLC and STLC understanding | Section 3 | ✅ |
+| Test a sample web application | NATA web app (Section 5) |
+| Test plan | Section 4 |
+| Test scenarios | Section 7 |
+| Minimum 15 test cases | Section 8 – 48 test cases |
+| Positive and negative testing | Section 8 (Type column) |
+| Functional and non-functional testing | Section 8 (Category column) |
+| Test execution records | Section 9 |
+| Initial defect log | Section 11 |
+| SDLC and STLC understanding | Section 3 |
 
 ## 3. Testing Concepts Applied
 
